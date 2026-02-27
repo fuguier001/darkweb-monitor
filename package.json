@@ -1,0 +1,28 @@
+{
+  "name": "darkweb-monitor-mcp",
+  "version": "1.0.0",
+  "description": "暗网监控 MCP Server - 集成到 Agent Reach",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "darkweb-monitor": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "dark-web",
+    "cybersecurity",
+    "threat-intelligence"
+  ],
+  "author": "Claude Code",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
